@@ -17,5 +17,5 @@ As with most interactive fiction games, the player interacts with the game engin
 ## More Information
 * [The facebook discussion that prompted the game.](http://www.facebook.com/royjanik/posts/10101478959545090)
 * [The thread devoted to solving the game](http://forum.austinimprov.com/viewtopic.php?f=7&t=12893&p=115852) on [[The Austin Improv Forums]].
-* [The game itself](http://hujhax.austinimprov.com/files/misc/HideoutGame/play.html), playable in your browser.
+* [The game itself](https://hujhax.github.io/hideout-text-adventure/play.html), playable in your browser.
 * [[The Hideout Text Adventure-Source Code|The source code for the game.]]

@@ -4,6 +4,11 @@ This guide documents the procedures, formatting rules, scripts, and troubleshoot
 
 ---
 
+> [!IMPORTANT]
+> **Git & Deployment Rule**: Do **NOT** push commits or submit changes to GitHub unless explicitly asked by the user to do so. Keep all work local until explicitly requested.
+
+---
+
 ## 1. Pipeline Overview
 
 ```mermaid
