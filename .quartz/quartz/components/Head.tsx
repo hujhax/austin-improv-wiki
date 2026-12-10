@@ -26,6 +26,7 @@ export default (() => {
     const path = url.pathname as FullSlug
     const baseDir = fileData.slug === "404" ? path : pathToRoot(fileData.slug!)
     const iconPath = joinSegments(baseDir, "static/icon.png")
+    const opensearchPath = joinSegments(baseDir, "static/opensearch.xml")
 
     // Url of current page
     const socialUrl =
@@ -93,6 +94,12 @@ export default (() => {
         )}
 
         <link rel="icon" href={iconPath} />
+        <link
+          rel="search"
+          type="application/opensearchdescription+xml"
+          title={cfg.pageTitle}
+          href={opensearchPath}
+        />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 
